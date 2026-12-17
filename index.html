@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Carta XIV - Hora Naranja</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 35px 16px;
+    background-image: url("Te quiero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: #49352d;
+    font-family: "Segoe Script", "Brush Script MT", cursive;
+}
+
+.contenedor {
+    max-width: 780px;
+    margin: 35px auto;
+    padding: 35px 30px;
+    background: rgba(255, 248, 237, 0.89);
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.18);
+}
+
+.encabezado {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+h1 {
+    font-size: 35px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+h2 {
+    font-size: 27px;
+    font-weight: normal;
+    color: #b36c45;
+    margin-top: 0;
+}
+
+.decoracion {
+    font-size: 22px;
+    color: #c17a4c;
+    margin: 15px 0;
+}
+
+.texto {
+    font-size: 19px;
+    line-height: 2;
+    text-align: justify;
+    white-space: pre-line;
+}
+
+.firma {
+    text-align: right;
+    font-size: 23px;
+    margin-top: 35px;
+    color: #a76543;
+}
+
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+button {
+    padding: 12px 22px;
+    border: 1px solid #bd805b;
+    border-radius: 25px;
+    background: #bd805b;
+    color: white;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #955b40;
+    transform: scale(1.04);
+}
+
+@media (max-width: 500px) {
+    .contenedor {
+        padding: 27px 20px;
+        margin: 15px auto;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    .texto {
+        font-size: 17px;
+        line-height: 1.9;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <div class="encabezado">
+        <h1>Carta XIV</h1>
+        <h2>“Hora Naranja”</h2>
+        <div class="decoracion">☀︎ · · · 🍊 · · · ☀︎</div>
+    </div>
+
+    <div class="texto">
+
+Miro la tarde y quiero ver si esta tarde fue tan bonita como aquella tarde del 18 de agosto que decidimos estar juntos, no lo es, esa tarde pude sentir a mi mejor amiga, a mi novia y a una gran persona que vivían en un solo cuerpo, esa tarde conocí todas las formas de querer y soñar con que mañana será un día mejor, y ese sueño vive conmigo, no quiero dejar de soñar, ni de ser un soñador que pueda vivir en tus sueños y en los míos.
+
+Dicen que el amor es un sueño, el sueño más bonito que una persona tiene, ¿verdad?
+
+Tú eras un sueño, y ahora ese sueño se hizo realidad, durante la hora naranja que más amo, no de un lugar especial, ni en un día especial, pero tú lo volviste especial, no me interesa que me digan sobre las ciudades crepusculares, pero para mí tú eres mi tarde, mi hora naranja y mi mandarina, eres mi cómplice, compañera, mejor amiga y novia, en fin, eres mi amor, Mi Dafne.
+
+    </div>
+
+    <div class="firma">
+        Para mi hora naranja 🍊
+    </div>
+
+    <div class="botones">
+        <button onclick="reproducirMusica()" id="botonMusica">
+            ♫ Reproducir música
+        </button>
+    </div>
+
+    <audio id="musica" loop>
+        <source src="Unmontón.mp3" type="audio/mpeg">
+    </audio>
+
+</div>
+
+<script>
+const musica = document.getElementById("musica");
+const boton = document.getElementById("botonMusica");
+
+function reproducirMusica() {
+    if (musica.paused) {
+        musica.play().then(() => {
+            boton.textContent = "♫ Pausar música";
+        }).catch(() => {
+            boton.textContent = "♫ Reintentar reproducción";
+        });
+    } else {
+        musica.pause();
+        boton.textContent = "♫ Reproducir música";
+    }
+}
+</script>
+
+</body>
+  </html>
+  
